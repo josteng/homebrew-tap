@@ -1,6 +1,6 @@
 cask "heft" do
-  version "0.8.0"
-  sha256 "faa13859c8c10a23936ee9e2ce4a4f1bbf8686b0855a5bd27ddcb1cb9be44c32"
+  version "0.8.1"
+  sha256 "28db97e5a7d439e85ace2641b6a22c7a15c649f657acf12cdbac36b4ff8279d1"
 
   url "https://github.com/josteng/Heft/releases/download/v#{version}/Heft-#{version}.zip"
   name "Heft"
